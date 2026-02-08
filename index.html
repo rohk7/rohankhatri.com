@@ -179,19 +179,20 @@
     /* Resume Button */
     .resume-btn {
       display: inline-block;
-      margin-top: 15px;
-      padding: 12px 24px;
-      background-color: #333;
-      color: #fff;
-      text-decoration: none;
+      margin-top: 10px;
+      padding: 2px 0;
+      color: #333;
+      text-decoration: underline;
       font-size: 1rem;
-      font-weight: 500;
-      border-radius: 4px;
-      transition: background-color 0.2s;
+      font-weight: 400;
     }
 
     .resume-btn:hover {
-      background-color: #555;
+      color: #111;
+    }
+
+    .resume-btn + .resume-btn {
+      margin-left: 10px;
     }
 
     /* Skills */
@@ -222,47 +223,28 @@
 
     /* Collapsible Sections */
     .section-toggle {
-      margin-bottom: 20px;
-      border: 1px solid #ddd;
-      border-radius: 6px;
-      overflow: hidden;
+      margin-bottom: 10px;
+      border: none;
     }
 
     .section-toggle summary {
-      font-size: 1.5rem;
+      font-size: 1.15rem;
       font-weight: 600;
-      padding: 15px 20px;
-      background-color: #fff;
+      padding: 4px 0;
+      background-color: transparent;
       cursor: pointer;
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      list-style: disclosure-closed inside;
+      display: list-item;
     }
 
-    .section-toggle summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .section-toggle summary::after {
-      content: "+";
-      font-size: 1.5rem;
-      font-weight: 300;
-      transition: transform 0.2s;
-    }
-
-    .section-toggle[open] summary::after {
-      content: "−";
-    }
-
-    .section-toggle summary:hover {
-      background-color: #f5f5f5;
+    .section-toggle[open] summary {
+      list-style: disclosure-open inside;
     }
 
     .section-content {
-      padding: 20px;
-      background-color: #fafafa;
-      border-top: 1px solid #ddd;
+      padding: 6px 0 10px;
+      background-color: transparent;
+      border-top: none;
     }
 
     /* Education Bar */
@@ -341,37 +323,26 @@
 
     .books-list {
       list-style: none;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 25px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
     }
 
     .books-list li {
-      display: flex;
-      gap: 15px;
-      padding: 15px;
-      background: #fff;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      transition: box-shadow 0.2s;
-    }
-
-    .books-list li:hover {
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 120px;
+      text-align: center;
     }
 
     .book-cover {
       flex-shrink: 0;
-      width: 80px;
-      height: 120px;
+      width: 100px;
+      height: 150px;
       object-fit: cover;
-      border-radius: 4px;
-      cursor: pointer;
+      border-radius: 0;
     }
 
     .book-info {
-      display: flex;
-      flex-direction: column;
+      margin-top: 8px;
     }
 
     .books-list strong {
@@ -379,21 +350,7 @@
       line-height: 1.3;
     }
 
-    .books-list a {
-      color: #333;
-      text-decoration: none;
-    }
 
-    .books-list a:hover {
-      text-decoration: underline;
-    }
-
-    .book-comment {
-      margin-top: 8px;
-      color: #555;
-      font-size: 0.9rem;
-      line-height: 1.5;
-    }
 
   </style>
 </head>
@@ -405,6 +362,7 @@
       <img src="flag.png" alt="Logo">
       <h1>Rohan Khatri</h1>
       <a href="Rohan_s_Resume.pdf" class="resume-btn" download>Download Resume</a>
+      <a href="/thingstosay" class="resume-btn">Things to Say</a>
     </header>
 
     <!-- Education Bar -->
@@ -418,17 +376,17 @@
     </div>
 
     <!-- About Me -->
-    <details class="section-toggle" open>
+    <details class="section-toggle">
       <summary>About Me</summary>
       <div class="section-content">
         <p class="about-text">
-          Hey there! I am Rohan. I am a junior Electrical Engineering and Physics Student at Texas Tech University. I have a deep passion for building things and understanding the nature. I started programming when I was 15 to build mobile games. Ever since, I have worked on games, apps and hardware projects. Apart from that, I love to read. One of my all time favourite books is Lord of the rings (search the flag at the top :p). Below are some of my relevant projects:
+          Hullo! I am Rohan. I am a junior Electrical Engineering and Physics Student at Texas Tech University. I have a deep passion for building things and understanding the nature. I started programming when I was 15 to build mobile games. Ever since, I have worked on games, apps and hardware projects. Apart from that, I love to read. One of my all time favourite books is Lord of the rings (search the flag at the top). Below are some of my major projects:
         </p>
       </div>
     </details>
 
     <!-- Projects -->
-    <details class="section-toggle" open>
+    <details class="section-toggle">
       <summary>Projects</summary>
       <div class="section-content">
 
@@ -459,7 +417,7 @@
             <img src="Hex_2.jpg" alt="Hexacopter 2">        
           </div>
         <p>
-          This is a custom built hexacopter drone that will do subsurface imaging in hazardous environments with an integrated Ground Penetrating Sensor (GPR). This project was being developed by 1 graduate student, 1 senior undergraduate, and me. They two graduated so by default I am the project lead now and will work with students who join in future. I am responsible for getting the drone to fly smoothly and reliably, and integrating the GPR sensor that will be provided by another lab. My goal is to get this done before summer 26 starts.
+          This is a custom built hexacopter drone that will do subsurface imaging in hazardous environments with an integrated Ground Penetrating Sensor (GPR). This project was being developed by 1 graduate student, 1 senior undergraduate, and me. They two graduated so became the defacto project lead. Currently, I have 2 undergrads working under me on this one. I am responsible for getting the drone to fly smoothly and reliably, and integrating the GPR sensor that will be provided by another lab. My goal is to get this done before summer 26 starts.
         </p>
       </div>
 
@@ -470,7 +428,7 @@
             <img src="Flyover.jpg" alt="Flyover Drone">
         </div>
         <p>
-          This is a flyover tricopter drone that will fly over a stadium on campus. Just like the project above, I inherited this one too.
+          This is a flyover tricopter drone that will fly over a stadium on campus. Just like the project above, I inherited this one too. I am working alone on this one. 
         </p>
       </div>
 
@@ -576,49 +534,37 @@
           <li>
             <img src="bookcovers/lotr.jpg" alt="The Lord of the Rings" class="book-cover">
             <div class="book-info">
-              <a href="https://www.goodreads.com/book/show/33.The_Lord_of_the_Rings" target="_blank"><strong>The Lord of the Rings</strong></a>
-              <span>J.R.R. Tolkien</span>
-              <p class="book-comment">The imagination of Tolkien is beyond words. No book has had more moral impact on me than this one.</p>
+              <strong>The Lord of the Rings</strong>
             </div>
           </li>
           <li>
             <img src="bookcovers/blindwatchmaker.jpg" alt="The Blind Watchmaker" class="book-cover">
             <div class="book-info">
-              <a href="https://www.goodreads.com/book/show/117047.The_Blind_Watchmaker" target="_blank"><strong>The Blind Watchmaker</strong></a>
-              <span>Richard Dawkins</span>
-              <p class="book-comment">Dawkins explains how complex beings can arise from a surprisingly simple process. Builds deep intuition for seemingly unintuitive idea.</p>
+              <strong>The Blind Watchmaker</strong>
             </div>
           </li>
           <li>
             <img src="bookcovers/theselfishgene.jpg" alt="The Selfish Gene" class="book-cover">
             <div class="book-info">
-              <a href="https://www.goodreads.com/book/show/61535.The_Selfish_Gene" target="_blank"><strong>The Selfish Gene</strong></a>
-              <span>Richard Dawkins</span>
-              <p class="book-comment">Classic. My first book that got me fascinated with evolutionary biology.</p>
+              <strong>The Selfish Gene</strong>
             </div>
           </li>
           <li>
             <img src="bookcovers/the%20invention%20of%20nature.jpg" alt="The Invention of Nature" class="book-cover">
             <div class="book-info">
-              <a href="https://www.goodreads.com/book/show/22055262-the-invention-of-nature" target="_blank"><strong>The Invention of Nature</strong></a>
-              <span>Andrea Wulf</span>
-              <p class="book-comment">Biography of Alexander von Humboldt. His intense curiosity to explore and understand nature is fascinating.</p>
+              <strong>The Invention of Nature</strong>
             </div>
           </li>
           <li>
             <img src="bookcovers/feynman.jpg" alt="Surely You're Joking, Mr. Feynman!" class="book-cover">
             <div class="book-info">
-              <a href="https://www.goodreads.com/book/show/35167685-surely-you-re-joking-mr-feynman" target="_blank"><strong>Surely You're Joking, Mr. Feynman!</strong></a>
-                <span>Richard Feynman</span>
-              <p class="book-comment">Funniest book I have ever read.</p>
+              <strong>Surely You're Joking, Mr. Feynman!</strong>
             </div>
           </li>
           <li>
             <img src="bookcovers/matt_rid.jpg" alt="How Innovation Works" class="book-cover">
             <div class="book-info">
-              <a href="https://www.goodreads.com/book/show/45449488-how-innovation-works" target="_blank"><strong>How Innovation Works</strong></a>
-              <span>Matt Ridley</span>
-              <p class="book-comment">A must read for engineers or those involved in technology. Ridley explains the evolutionary nature of innovation contrary to the "Eureka!" myth.</p>
+              <strong>How Innovation Works</strong>
             </div>
           </li>
         </ul>
