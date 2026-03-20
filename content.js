@@ -23,7 +23,7 @@ const SITE_CONTENT = {
         FreeRTOS firmware, hand-soldered all components, built the AWS cloud backend, and 
         shipped a companion React Native mobile app.
         Currently exploring potential applications for the device, particularly in providing 
-        aid to vision-impaired individuals.<br><strong>Won a social entrepreneurship challenge for this project with a cash prize and got some media coverage.</strong>
+        aid to vision-impaired individuals.<br>Won a social entrepreneurship challenge for this project with a cash prize and got some media.
 
       `,
       keyDetail: `Achieved ~500ms end-to-end latency; the hardest engineering problem was 
