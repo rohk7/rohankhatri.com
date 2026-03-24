@@ -16,17 +16,15 @@ const SITE_CONTENT = {
       images: ["Mentis3.jpg", "Mentis2.jpg", "Mentis.jpg"],
       tags: ["Funded Research", "Won Social Entrepreneurship Challenge"],
       description: `
-        In the summer of 2025 I came up with the idea of Mentis AI — a proof of concept 
-        wearable device that provides low-friction interaction with a personal AI assistant.
+        In the summer of 2025 I came up with the idea of Mentis AI — a wearable device that provides low-friction interaction with a personal AI assistant.
         The project was funded by the Honors College and the professor whose lab I worked in.
         I served as the sole project architect end-to-end: designed the PCB, wrote the 
-        FreeRTOS firmware, hand-soldered all components, built the AWS cloud backend, and 
-        shipped a companion React Native mobile app.
+        FreeRTOS firmware, hand-soldered all components, built the AWS cloud backend, and a companion React Native mobile app.
         Currently exploring potential applications for the device, particularly in providing 
         aid to vision-impaired individuals.<br>Won a social entrepreneurship challenge for this project with a cash prize and got some media.
 
       `,
-      keyDetail: `Achieved ~500ms end-to-end latency; the hardest engineering problem was 
+      keyDetail: `Achieved sub-2s end-to-end latency; the hardest engineering problem was 
       memory management on the ESP32’s tiny heap. The data-packets circular buffer couldn't be more than ~100KB.`,
 
       technical: `
@@ -48,13 +46,13 @@ const SITE_CONTENT = {
       images: ["Hex_1.jpg", "Hex_2.jpg"],
       tags: ["Project Architect", "Active"],
       description: `
-        I am the lead and architect for this project. It is a super long project it is basically a UXO detection Hexacopter drone for Ukrainian conflict zones for people to navigate safely. I have some undergraduate students under me. My technical responsibilities for this are:
+        I am the lead and architect for this project. It is a super long project it is basically a UXO detection Hexacopter drone for Ukrainian conflict zones for people to navigate safely. I have some undergraduate students working with me. My technical responsibilities for this are (pretty much everything but this is the summary):
       `,
       responsibilities: [
         "Stable autonomous flight (solving mechanical and software problems) — Pretty much done",
         "Custom GPR sensor operating from 6 ft altitude with 1 ft soil penetration depth - Work in progress",
         "Intuitive desktop software for the end user - Soon to start after GPR is done",
-        "Custom signal processing software to interpret GPR returns - Hardest part, will start after some progress on the GPR",
+        "Custom signal processing software to interpret GPR returns - Hardest part, will start after some progress on the GPR Hardware",
       ],
     },
     {
