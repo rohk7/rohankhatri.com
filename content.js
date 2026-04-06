@@ -14,12 +14,12 @@ const SITE_CONTENT = {
       id: "mentis",
       title: "Mentis AI",
       images: ["Mentis3.jpg", "Mentis2.jpg", "Mentis.jpg"],
-      tags: ["Funded Research", "Won Social Entrepreneurship Challenge"],
+      tags: ["Passion Project"],
       description: `
         In the summer of 2025 I came up with the idea of Mentis AI — a wearable device that provides low-friction interaction with a personal AI assistant.
-        The project was funded by the Honors College and the professor whose lab I worked in.
+        I got the funds to work on it.
         I served as the sole project architect end-to-end: designed the PCB, wrote the 
-        FreeRTOS firmware, hand-soldered all components, built the AWS cloud backend, and a companion React Native mobile app.
+        multicore firmware for parallel functionality, hand-soldered all components, built the AWS cloud backend, and a companion React Native mobile app.
         Currently exploring potential applications for the device, particularly in providing 
         aid to vision-impaired individuals.<br>Won a social entrepreneurship challenge for this project with a cash prize and got some media.
 
@@ -28,25 +28,21 @@ const SITE_CONTENT = {
       memory management on the ESP32’s tiny heap. The data-packets circular buffer couldn't be more than ~100KB.`,
 
       technical: `
-        The user wears the device on their ear and presses a button to speak. The ESP32 records the audio and streams the UDP packets to my server, both in parallel (dual cores). The server 
+        The user wears the device on their ear and presses a button to speak. The ESP32 records the audio and streams the UDP packets to my EC2 server, both in parallel (dual cores). The server 
         receives the bytes, sends them to the OpenAI Realtime API, then streams the response 
-        back to the device over TCP — which plays it on a transducer functioning as a bone-
-        conducting speaker. The device is also rechargeable via USB-C.
-        Stack: ESP32 SoC, custom PCB with power management ICs and audio frontend, dual-core 
-        FreeRTOS firmware, Dockerized Python server on AWS EC2, WebSocket + TCP/UDP streaming, 
-        React Native mobile app.
+        back to the device over TCP, which plays it on a transducer functioning as a bone-
+        conducting speaker. The device is rechargeable via USB-C.
         Check out <a href="https://github.com/rohankumarkhatri/Mentis-AI/tree/main" target="_blank" rel="noopener">the repo</a> for full details
       `,
       githubNote: true,
-      ps: "All skills on this project were learned independently, outside of coursework.",
     },
     {
       id: "hexacopter",
       title: "UXO Detection Hexacopter",
       images: ["Hex_1.jpg", "Hex_2.jpg"],
-      tags: ["Project Architect", "Active"],
+      tags: ["Project Architect", "Work"],
       description: `
-        I am the lead and architect for this project. It is a super long project it is basically a UXO detection Hexacopter drone for Ukrainian conflict zones for people to navigate safely. I have some undergraduate students working with me. My technical responsibilities for this are (pretty much everything but this is the summary):
+        I am the lead and architect for this project. It is a super long project it is basically a UXO detection Hexacopter drone for Ukrainian conflict zones for people to navigate safely. I have some undergraduate students working with me. My technical responsibilities for this are (basically everything):
       `,
       responsibilities: [
         "Stable autonomous flight (solving mechanical and software problems) — Pretty much done",
@@ -59,19 +55,28 @@ const SITE_CONTENT = {
       id: "flyover",
       title: "Flyover Tricopter Drone",
       images: ["Flyover.jpg"],
-      tags: ["Project Architect", "Active"],
+      tags: ["Project Architect", "Work"],
       description: `
-        F22 shaped flyover tricopter drone designed to fly over a stadium on campus for aerial   
+        Model F22 flyover drone designed to fly over a stadium on campus for aerial   
         demonstrations. I inherited this project and am working on it solo.
-        Responsible for full flight stabilization and fabricating a 3D-printed F-22 
-        plastic airframe for the platform.
+        Responsible for full flight stabilization (a lot of mechanical challenges) and making a 3D-printed F-22 
+        plastic airframe for the platform (a lot CADing in Fusion 360).
       `,
+    },
+    {
+      id: "rover",
+      title: "Soccer Playing Rover",
+      images: ["PCB.jpg", "rover1.jpg", "rover2.jpg", "rover3.jpg"],
+      tags: ["Robotics Project Lab", "Work in progress"],
+      description: `
+        A fully autonomous rover that can collect correct colored ping pong balls as a kicker put them in the goal and protect the goal when in goalie mode. Figured out the whole architecture, made full mechnical assembly in Fusion 360 and PCB in KiCad.
+       `,
     },
     {
       id: "height",
       title: "Gravity-Based Height Measurement Device",
       images: [],
-      tags: ["High School Project"],
+      tags: ["High School Passion Project"],
       description: `
         Inspired by a physics problem — that you can determine height from time of free fall — 
         I built a 7-foot electromechanical wooden contraption to measure a person's height.
