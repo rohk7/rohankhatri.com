@@ -127,7 +127,7 @@ const SITE_CONTENT = {
     { title: "The Lord of the Rings",          cover: "bookcovers/lotr.jpg" },
     { title: "The Blind Watchmaker",            cover: "bookcovers/blindwatchmaker.jpg" },
     { title: "The Selfish Gene",                cover: "bookcovers/theselfishgene.jpg" },
-    { title: "The Invention of Nature",         cover: "bookcovers/the%20invention%20of%20nature.jpg" },
+    { title: "The Invention of Nature",         cover: "bookcovers/invention.jpg" },
     { title: "Surely You're Joking, Mr. Feynman!", cover: "bookcovers/feynman.jpg" },
     { title: "When Breath Becomes Air",         cover: "bookcovers/breathair.jpg" },
   ],
