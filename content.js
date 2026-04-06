@@ -129,11 +129,7 @@ const SITE_CONTENT = {
     { title: "The Selfish Gene",                cover: "bookcovers/theselfishgene.jpg" },
     { title: "The Invention of Nature",         cover: "bookcovers/the%20invention%20of%20nature.jpg" },
     { title: "Surely You're Joking, Mr. Feynman!", cover: "bookcovers/feynman.jpg" },
-    { title: "How Innovation Works",            cover: "bookcovers/matt_rid.jpg" },
-    { title: "Superintelligence",               cover: "bookcovers/superintelligence.jpg" },
-    { title: "Life 3.0",                        cover: "bookcovers/life3.0.jpg" },
     { title: "When Breath Becomes Air",         cover: "bookcovers/breathair.jpg" },
-    { title: "Guns, Germs, and Steel",          cover: "bookcovers/gunsgermssteel.jpg" },
   ],
 
   contact: {
