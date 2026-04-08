@@ -298,9 +298,14 @@
     swContainer.innerHTML = `<p class="software-note">${sw.note}</p>`;
 
     sw.items.forEach(item => {
+      const swTags = (item.tags || []).map((t, i) =>
+        `<span class="project-tag${i === 0 ? ' highlight' : ''}">${t}</span>`
+      ).join('');
+
       swContainer.innerHTML += `
         <div class="project">
           <h3>${item.title}</h3>
+          ${swTags ? `<div class="project-tags">${swTags}</div>` : ''}
           <p>${clean(item.description)}</p>
           ${makeImageBlock(item.images, true)}
         </div>
