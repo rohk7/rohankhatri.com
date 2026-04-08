@@ -90,10 +90,19 @@ const SITE_CONTENT = {
   ],
 
   softwareProjects: {
-    note: "All made in the pre-vibe-coding era, mostly high school stuff.",
+    note: "",
     items: [
       {
-        title: "Tech Schedule",
+        title: "March Madness Bracket Prediciton",
+        // images: ["old/TSicon.png","old/TS1.png","old/TS2.png","old/TS3.png","old/TS4.png","old/TS5.png"],
+        description: `
+         Built a logistic regression model trained on 23 years of basketball efficiency data; ran 10,000 Monte Carlo simulations per
+         matchup to generate win probability distributions – 73% of the bracket predicted accurately; correctly forecasted #12 High 
+         Point and #11 VCU upsets and the early exit of #1 seed Florida, outperforming public consensus (yay) 
+        `,
+      },   
+      {
+        title: "Tech Schedule [freshman year]",
         images: ["old/TSicon.png","old/TS1.png","old/TS2.png","old/TS3.png","old/TS4.png","old/TS5.png"],
         description: `
           A mobile app for Texas Tech University allowing students and instructors to view 
@@ -105,17 +114,17 @@ const SITE_CONTENT = {
         `,
       },
       {
-        title: "Stompy Square",
+        title: "Stompy Square [high school]",
         images: ["old/SS_icon.png","old/SS_FeatureGraphic.png","old/SS_1.png","old/SS_2.png"],
         description: "A mobile game made in Unity Game Engine.",
       },
       {
-        title: "Thrust Up!",
+        title: "Thrust Up! [high school]",
         images: ["old/THU_icon.png","old/THU_feature.png","old/THU1.png","old/THU2.png","old/THU3.png","old/THU4.png","old/THU5.png","old/THU6.png","old/THU7.png"],
         description: "A mobile game made in Godot Engine.",
       },
       {
-        title: "Torque",
+        title: "Torque [high school]",
         images: ["old/feature%20graphic.png","old/1.png","old/2.png","old/3.png","old/4.png","old/5.png"],
         description: "A mobile game made in Godot Engine.",
       },
