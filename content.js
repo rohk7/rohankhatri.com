@@ -90,7 +90,7 @@ const SITE_CONTENT = {
   ],
 
   softwareProjects: {
-    note: "All made in the pre-vibe-coding era.",
+    note: "All made in the pre-vibe-coding era, mostly high school stuff.",
     items: [
       {
         title: "Tech Schedule",
