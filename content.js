@@ -60,7 +60,7 @@ const SITE_CONTENT = {
         Model F22 flyover drone designed to fly over a stadium on campus for aerial   
         demonstrations. I inherited this project and am working on it solo.
         Responsible for full flight stabilization (a lot of mechanical challenges) and making a 3D-printed F-22 
-        plastic airframe for the platform (a lot CADing in Fusion 360).
+        plastic airframe for the platform (a lot CADing in Solidworks).
       `,
     },
     {
