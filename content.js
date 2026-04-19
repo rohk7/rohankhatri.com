@@ -156,7 +156,7 @@ const SITE_CONTENT = {
   },
 
   education: {
-    school: "Texas Tech University (Honors College)",
+    school: "Texas Tech University",
     degree: "B.S. Electrical Engineering & Physics",
     gpa: "3.9/4.0",
     expected: "Expected Fall 2027",
