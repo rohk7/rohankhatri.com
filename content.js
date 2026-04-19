@@ -32,7 +32,7 @@ const SITE_CONTENT = {
         receives the bytes, sends them to the OpenAI Realtime API, then streams the response 
         back to the device over TCP, which plays it on a transducer functioning as a bone-
         conducting speaker. The device is rechargeable via USB-C.
-        Check out <a href="https://github.com/rohankumarkhatri/Mentis-AI/tree/main" target="_blank" rel="noopener">the repo</a> for full details
+        Check out <a href="https://github.com/rohk7/Mentis-AI/tree/main" target="_blank" rel="noopener">the repo</a> for full details
       `,
       githubNote: true,
     },
@@ -149,10 +149,10 @@ const SITE_CONTENT = {
 
   contact: {
     email1: "rohkhatr@ttu.edu",
-    email2: "rohankumarkhatri66@gmail.com",
+    email2: "r71kha@gmail.com",
     phone: "(806) 535-7664",
-    github: "github.com/rohankumarkhatri",
-    githubUrl: "https://github.com/rohankumarkhatri",
+    github: "github.com/rohk7",
+    githubUrl: "https://github.com/rohk7",
   },
 
   education: {
