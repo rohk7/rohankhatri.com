@@ -54,7 +54,7 @@ const SITE_CONTENT = {
     {
       id: "flyover",
       title: "Flyover Tricopter Drone",
-      images: ["Flyover.jpg"],
+      images: ["Flyover.jpg", "Flyover1.png"],
       tags: ["Project Architect", "Work"],
       description: `
         Model F22 flyover drone designed to fly over a stadium on campus for aerial   
