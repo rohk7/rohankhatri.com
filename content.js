@@ -20,8 +20,8 @@ const SITE_CONTENT = {
         I got the funds to work on it.
         I served as the sole project architect end-to-end: designed the PCB, wrote the 
         multicore firmware for parallel functionality, hand-soldered all components, built the AWS cloud backend, and a companion React Native mobile app.
-        Currently exploring potential applications for the device, particularly in providing 
-        aid to vision-impaired individuals.<br>Won a social entrepreneurship challenge for this project with a cash prize and got some media.
+        
+        <br>Won $4,000 and got some media coverage.
 
       `,
       keyDetail: `Achieved sub-2s end-to-end latency; the hardest engineering problem was 
