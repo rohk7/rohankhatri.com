@@ -16,12 +16,11 @@ const SITE_CONTENT = {
       images: ["Mentis3.jpg", "Mentis2.jpg", "Mentis.jpg"],
       tags: ["Passion Project"],
       description: `
-        In the summer of 2025 I came up with the idea of Mentis AI — a wearable device that provides low-friction interaction with a personal AI assistant.
-        I got the funds to work on it.
+        Above is the proof of concept I built, in summer 2025, of a wearable AI assistant device to be used as visual aid for the blind.
         I served as the sole project architect end-to-end: designed the PCB, wrote the 
         multicore firmware for parallel functionality, hand-soldered all components, built the AWS cloud backend, and a companion React Native mobile app.
         
-        <br>Won $4,000 and got some media coverage.
+        <br>Got some media coverage and won $4,000 to take the project to the next level.
 
       `,
       keyDetail: `Achieved sub-2s end-to-end latency; the hardest engineering problem was 
@@ -40,7 +39,7 @@ const SITE_CONTENT = {
       id: "hexacopter",
       title: "UXO Detection Hexacopter",
       images: ["Hex_1.jpg", "Hex_2.jpg"],
-      tags: ["Project Architect", "Work"],
+      tags: ["Work"],
       description: `
         I am the lead and architect for this project. It is a super long project it is basically a UXO detection Hexacopter drone for Ukrainian conflict zones for people to navigate safely. I have some undergraduate students working with me. My technical responsibilities for this are (basically everything):
       `,
@@ -55,21 +54,19 @@ const SITE_CONTENT = {
       id: "flyover",
       title: "Flyover Tricopter Drone",
       images: ["Flyover.jpg", "Flyover1.png"],
-      tags: ["Project Architect", "Work"],
+      tags: [ "Work", "Solidworks"],
       description: `
-        Model F22 flyover drone designed to fly over a stadium on campus for aerial   
-        demonstrations. I inherited this project and am working on it solo.
-        Responsible for full flight stabilization (a lot of mechanical challenges) and making a 3D-printed F-22 
-        plastic airframe for the platform (a lot CADing in Solidworks).
+        Model F22 flyover drone designed to fly indoors in a basketball stadium for aerial   
+        demonstrations. Currently in development.
       `,
     },
     {
       id: "rover",
       title: "Soccer Playing Rover",
-      images: ["PCB.jpg", "rover1.jpg", "rover2.jpg", "rover3.jpg"],
-      tags: ["Robotics Project Lab", "Work in progress"],
+      images: ["PCB.jpg", "PCB2.jpg", "rover1.png", "rover2.png", "rover3.png"],
+      tags: ["Robotics Project Lab", "Fusion 360", "KiCad"],
       description: `
-        A fully autonomous rover that can collect correct colored ping pong balls as a kicker put them in the goal and protect the goal when in goalie mode. Figured out the whole architecture, made full mechnical assembly in Fusion 360 and PCB in KiCad.
+        A fully autonomous rover that can collect correct colored ping pong balls as a kicker put them in the goal and protect the goal when in goalie mode. Figured out the whole architecture, made full mechnical assembly in Fusion 360 and a flawless motor driver PCB (in first attempt) in KiCad.
        `,
     },
     {
