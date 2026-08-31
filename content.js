@@ -20,7 +20,7 @@ const SITE_CONTENT = {
         I served as the sole project architect end-to-end: designed the PCB, wrote the 
         multicore firmware for parallel functionality, hand-soldered all components, built the AWS cloud backend, and a companion React Native mobile app.
         
-        <br>Got some media coverage and won $4,000 to take the project to the next level.
+        <br>Got some media coverage and won $4,000 from <a href="https://en.wikipedia.org/wiki/Richard_L._Clemmer" target="_blank" rel="noopener">Richard L. Clemmer</a>, former CEO of NXP.
 
       `,
       keyDetail: `Achieved sub-2s end-to-end latency; the hardest engineering problem was 
