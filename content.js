@@ -36,21 +36,6 @@ const SITE_CONTENT = {
       githubNote: true,
     },
     {
-      id: "height",
-      title: "Gravity-Based Height Measurement Device",
-      images: [],
-      tags: ["High School Passion Project"],
-      description: `
-        Inspired by a physics problem — that you can determine height from time of free fall — 
-        I built a 7-foot electromechanical wooden contraption to measure a person's height.
-        The user stands on a platform, pulls a lever that releases a small wooden block. 
-        An Arduino counts time until the block cuts a laser-photodiode mesh, then uses 
-        equations of motion to calculate the height and display it on an LCD.
-        It didn't work perfectly, but it was fun to build. I later built a simpler version 
-        using sonar sensors that worked fantastically, basically a battery-powered height scale.
-      `,
-    },
-    {
       id: "rover",
       title: "Soccer Playing Rover",
       images: ["PCB.jpg", "PCB2.jpg", "rover1.png", "rover2.png", "rover3.png"],
@@ -75,6 +60,21 @@ const SITE_CONTENT = {
       tags: ["Failed Project", "SolidWorks"],
       description: `
         Model F22 flyover drone designed to fly indoors in a basketball stadium for aerial demonstrations. Did a lot of CAD in SolidWorks. The project was abandoned due to time and resource constraints. I had also lost interest.
+      `,
+    },
+    {
+      id: "height",
+      title: "Gravity-Based Height Measurement Device",
+      images: [],
+      tags: ["High School Passion Project"],
+      description: `
+        Inspired by a physics problem — that you can determine height from time of free fall — 
+        I built a 7-foot electromechanical wooden contraption to measure a person's height.
+        The user stands on a platform, pulls a lever that releases a small wooden block. 
+        An Arduino counts time until the block cuts a laser-photodiode mesh, then uses 
+        equations of motion to calculate the height and display it on an LCD.
+        It didn't work perfectly, but it was fun to build. I later built a simpler version 
+        using sonar sensors that worked fantastically, basically a battery-powered height scale.
       `,
     },
    
