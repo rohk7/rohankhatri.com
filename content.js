@@ -36,40 +36,6 @@ const SITE_CONTENT = {
       githubNote: true,
     },
     {
-      id: "hexacopter",
-      title: "UXO Detection Hexacopter",
-      images: ["Hex_1.jpg", "Hex_2.jpg"],
-      tags: ["Work"],
-      description: `
-        I am the lead and architect for this project. It is a super long project it is basically a UXO detection Hexacopter drone for Ukrainian conflict zones for people to navigate safely. I have some undergraduate students working with me. My technical responsibilities for this are (basically everything):
-      `,
-      responsibilities: [
-        "Stable autonomous flight (solving mechanical and software problems) — Pretty much done",
-        "Custom GPR sensor operating from 6 ft altitude with 1 ft soil penetration depth - Work in progress",
-        "Intuitive desktop software for the end user - Soon to start after GPR is done",
-        "Custom signal processing software to interpret GPR returns - Hardest part, will start after some progress on the GPR Hardware",
-      ],
-    },
-    {
-      id: "flyover",
-      title: "Flyover Tricopter Drone",
-      images: ["Flyover.jpg", "Flyover1.png"],
-      tags: [ "Work", "Solidworks"],
-      description: `
-        Model F22 flyover drone designed to fly indoors in a basketball stadium for aerial   
-        demonstrations. Currently in development.
-      `,
-    },
-    {
-      id: "rover",
-      title: "Soccer Playing Rover",
-      images: ["PCB.jpg", "PCB2.jpg", "rover1.png", "rover2.png", "rover3.png"],
-      tags: ["Robotics Project Lab", "Fusion 360", "KiCad"],
-      description: `
-        A fully autonomous rover that can collect correct colored ping pong balls as a kicker put them in the goal and protect the goal when in goalie mode. Figured out the whole architecture, made full mechnical assembly in Fusion 360 and a flawless motor driver PCB (in first attempt) in KiCad.
-       `,
-    },
-    {
       id: "height",
       title: "Gravity-Based Height Measurement Device",
       images: [],
@@ -84,6 +50,34 @@ const SITE_CONTENT = {
         using sonar sensors that worked fantastically, basically a battery-powered height scale.
       `,
     },
+    {
+      id: "rover",
+      title: "Soccer Playing Rover",
+      images: ["PCB.jpg", "PCB2.jpg", "rover1.png", "rover2.png", "rover3.png"],
+      tags: ["Robotics Project Lab", "Fusion 360", "KiCad"],
+      description: `
+        A fully autonomous rover that can collect correct colored ping pong balls as a kicker put them in the goal and protect the goal when in goalie mode. Figured out the whole architecture, made full mechnical assembly in Fusion 360 and a flawless motor driver PCB (in first attempt) in KiCad.
+       `,
+    },
+    {
+      id: "mars-solar",
+      title: "Simulated Mars Solar Research",
+      images: [],
+      tags: ["Research Lead", "Hardware"],
+      description: `
+        Leading a 2-student research team to test if standard off-the-shelf solar panels can work on Mars, or if future colonization missions will need special solar panels i.e. remaking existing supply chain. I designed the experiment from scratch and will be the primary author on the final paper.
+      `,
+    },
+    {
+      id: "flyover",
+      title: "Flyover Tricopter Drone",
+      images: ["Flyover.jpg", "Flyover1.png"],
+      tags: ["Failed Project", "SolidWorks"],
+      description: `
+        Model F22 flyover drone designed to fly indoors in a basketball stadium for aerial demonstrations. Did a lot of CAD in SolidWorks. The project was abandoned due to time and resource constraints. I had also lost interest.
+      `,
+    },
+   
   ],
 
   softwareProjects: {
@@ -96,7 +90,7 @@ const SITE_CONTENT = {
         description: `
          Built a logistic regression model trained on 23 years of basketball efficiency data; ran 10,000 Monte Carlo simulations per
          matchup to generate win probability distributions – 73% of the bracket predicted accurately; correctly forecasted #12 High 
-         Point and #11 VCU upsets and the early exit of #1 seed Florida, outperforming public consensus (yay) 
+         Point and #11 VCU upsets and the early exit of #1 seed Florida, outperforming public consensus
         `,
       },   
       {
