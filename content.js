@@ -59,7 +59,7 @@ const SITE_CONTENT = {
       images: ["Flyover.jpg", "Flyover1.png"],
       tags: ["Failed Project", "SolidWorks"],
       description: `
-        Model F22 flyover drone designed to fly indoors in a basketball stadium for aerial demonstrations. Did a lot of CAD in SolidWorks. The project was abandoned due to time and resource constraints. I had also lost interest.
+        Model F22 flyover drone designed to fly indoors in a basketball stadium for aerial demonstrations. Did a lot of CAD in SolidWorks. Project was handed off to another lab memeber.
       `,
     },
     {
