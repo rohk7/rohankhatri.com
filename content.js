@@ -17,10 +17,10 @@ const SITE_CONTENT = {
       tags: ["Passion Project"],
       description: `
         Above is the proof of concept I built, in summer 2025, of a wearable AI assistant device to be used as visual aid for the blind.
-        I served as the sole project architect end-to-end: designed the PCB, wrote the 
-        multicore firmware for parallel functionality, hand-soldered all components, built the AWS cloud backend, and a companion React Native mobile app.
+        I served as the sole project architect: designed the PCB, wrote the 
+        multicore firmware for parallel functionality, built the AWS cloud backend, and a companion React Native mobile app.
         
-        <br>Got some media coverage and won $4,000 from <a href="https://en.wikipedia.org/wiki/Richard_L._Clemmer" target="_blank" rel="noopener">Richard L. Clemmer</a>, former CEO of NXP.
+        <br>Got some media coverage and $4,000 from <a href="https://en.wikipedia.org/wiki/Richard_L._Clemmer" target="_blank" rel="noopener">Richard L. Clemmer</a>, former CEO of NXP.
 
       `,
       keyDetail: `Achieved sub-2s end-to-end latency; the hardest engineering problem was 
@@ -41,7 +41,7 @@ const SITE_CONTENT = {
       images: ["PCB.jpg", "PCB2.jpg", "rover1.png", "rover2.png", "rover3.png"],
       tags: ["Robotics Project Lab", "Fusion 360", "KiCad"],
       description: `
-        A fully autonomous rover that can collect correct colored ping pong balls as a kicker put them in the goal and protect the goal when in goalie mode. Figured out the whole architecture, made full mechnical assembly in Fusion 360 and a flawless motor driver PCB (in first attempt) in KiCad.
+        A fully autonomous rover that can collect correct colored ping pong balls as a kicker put them in the goal and protect the goal when in goalie mode. Figured out the complete architecture, made the mechnical assembly in Fusion 360 and a motor driver PCB (flawless in first attempt) in KiCad.
        `,
     },
     {
@@ -50,7 +50,7 @@ const SITE_CONTENT = {
       images: [],
       tags: ["Research Lead", "Hardware"],
       description: `
-        Authoring a 2-student research team to test if standard off-the-shelf solar panels can work on Mars, or if future colonization missions will need special solar panels i.e. remaking existing supply chain.
+        Primary authoring a 3-student research team to test if standard off-the-shelf solar panels can work on Mars, or if future colonization missions will need special solar panels i.e. remaking existing supply chain.
       `,
     },
     {
