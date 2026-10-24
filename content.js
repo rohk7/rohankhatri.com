@@ -50,7 +50,7 @@ const SITE_CONTENT = {
       images: [],
       tags: ["Research Lead", "Hardware"],
       description: `
-        Leading a 2-student research team to test if standard off-the-shelf solar panels can work on Mars, or if future colonization missions will need special solar panels i.e. remaking existing supply chain. I designed the experiment from scratch and will be the primary author on the final paper.
+        Authoring a 2-student research team to test if standard off-the-shelf solar panels can work on Mars, or if future colonization missions will need special solar panels i.e. remaking existing supply chain.
       `,
     },
     {
