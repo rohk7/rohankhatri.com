@@ -41,7 +41,7 @@ const SITE_CONTENT = {
       images: ["PCB.jpg", "PCB2.jpg", "rover1.png", "rover2.png", "rover3.png"],
       tags: ["Robotics Project Lab", "Fusion 360", "KiCad"],
       description: `
-        A fully autonomous rover that can collect correct colored ping pong balls as a kicker put them in the goal and protect the goal when in goalie mode. Figured out the complete architecture, made the mechnical assembly in Fusion 360 and a motor driver PCB (flawless in first attempt) in KiCad.
+        A fully autonomous rover that can collect correct colored ping pong balls as a kicker put them in the goal and protect the goal when in goalie mode. Designed the whole architecture, made the mechnical assembly in Fusion 360 and a beautiful motor driver PCB (flawless in first attempt) in KiCad.
        `,
     },
     {
