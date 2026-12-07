@@ -50,7 +50,7 @@ const SITE_CONTENT = {
       images: [],
       tags: ["Research Lead", "Hardware"],
       description: `
-        Primary authoring a 3-student research team to test if standard off-the-shelf solar panels can work on Mars, or if future colonization missions will need special solar panels i.e. remaking existing supply chain.
+        Primary authoring a 3-student research team to test if standard off-the-shelf solar panels can work on Mars, or if future colonization missions will need special solar panels i.e. remaking existing supply chain. Methodology is to tune a halogen lamp light spectrum (clever filtering in different regions) to match the solar spectrum on Mars and Earth (and also changing the intensity of course) and see measure the efficency of solar panels. And then will simulate the temprature conditions.This allows us to isolate every variable and see how it affects the solar panel efficency. I designed the whole experiment.
       `,
     },
     {
@@ -59,7 +59,16 @@ const SITE_CONTENT = {
       images: ["Flyover.jpg", "Flyover1.png"],
       tags: ["Failed Project", "SolidWorks"],
       description: `
-        Model F22 flyover drone designed to fly indoors in a basketball stadium for aerial demonstrations. Did a lot of CAD in SolidWorks. Project was handed off to another lab memeber.
+        Model F22 flyover drone designed to fly indoors in a basketball stadium for aerial demonstrations. Project was handed to me first. I did a lot of CAD in SolidWorks and prototyping. Project was then handed off to another lab memeber.
+      `,
+    },
+    {
+      id: "FPGA-audio-analyzer",
+      title: "Realtime Audio Analyzer",
+      images: [],
+      tags: ["FPGA", "Hardware"],
+      description: `
+        A custom audio analyzer built on an FPGA, designed to process and analyze audio signals in real-time. Audio comes in through the microphone, FPGA computes the FFT (realtime and fast because.. you know.. its an FPGA) then switches on the FPGA Basys 3 board are used to suppress different parts of the FFT output e.g. increase treble, suppress bass, etc and then the ifft of the resulting signal is computed and the output signal comes out through the pins which connects to a DAC aux module which connects to a big speaker. It worked perfectly, all of it.
       `,
     },
     {
