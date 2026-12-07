@@ -59,7 +59,7 @@ const SITE_CONTENT = {
       images: ["Flyover.jpg", "Flyover1.png"],
       tags: ["SolidWorks"],
       description: `
-        Model F22 flyover drone designed to fly indoors in a basketball stadium for aerial demonstrations. Project was handed to me first. I did a lot of CAD in SolidWorks and prototyping. Project was then handed off to another lab memeber.
+        A model F22 flyover drone designed to fly indoors in a basketball stadium for aerial demonstrations. Project was handed to me first. I did a lot of CAD in SolidWorks and prototyping. Project was then handed off to another lab memeber.
       `,
     },
     {
@@ -68,7 +68,7 @@ const SITE_CONTENT = {
       images: [],
       tags: ["FPGA project", "Hardware"],
       description: `
-        A custom audio analyzer built on an FPGA, designed to process and analyze audio signals in real-time. Audio comes in through the microphone, FPGA computes the FFT (realtime and fast because.. you know.. its an FPGA) then switches on the FPGA Basys 3 board are used to suppress different parts of the FFT output e.g. increase treble, suppress bass, etc and then the ifft of the resulting signal is computed and the output signal comes out through the pins which connects to a DAC aux module which connects to a big speaker. It worked perfectly, all of it.
+        Audio analyzer built on an FPGA to process audio signals in real-time. Audio comes in through the microphone, FPGA computes the FFT (realtime and fast because.. you know.. its an FPGA) then switches on the FPGA Basys 3 board are used to suppress different parts of the FFT output e.g. increase treble, suppress bass, etc and then the ifft of the resulting signal is computed and the output signal comes out of gpio pins which connect to a DAC aux module which is connected to an anker speaker. It worked perfectly, all of it.
       `,
     },
     {
