@@ -20,7 +20,7 @@ const SITE_CONTENT = {
         I served as the sole project architect: designed the PCB, wrote the 
         multicore firmware for parallel functionality, built the AWS cloud backend, and a companion React Native mobile app.
         
-        <br>Got some media coverage and $4,000 from <a href="https://en.wikipedia.org/wiki/Richard_L._Clemmer" target="_blank" rel="noopener">Richard L. Clemmer</a>, former CEO of NXP.
+        <br>Got some media coverage and $4,000 from <a href="https://www.google.com/search?q=Richard+L.+Clemmer">Richard L. Clemmer</a>, former CEO of NXP.
 
       `,
       keyDetail: `Achieved sub-2s end-to-end latency; the hardest engineering problem was 
@@ -50,14 +50,14 @@ const SITE_CONTENT = {
       images: [],
       tags: ["Research Lead", "Hardware"],
       description: `
-        Primary authoring a 3-student research team to test if standard off-the-shelf solar panels can work on Mars, or if future colonization missions will need special solar panels i.e. remaking existing supply chain. Methodology is to tune a halogen lamp light spectrum (clever filtering in different regions) to match the solar spectrum on Mars and Earth (and also changing the intensity of course) and see measure the efficency of solar panels. And then will simulate the temprature conditions.This allows us to isolate every variable and see how it affects the solar panel efficency. I designed the whole experiment.
+        Primary authoring a 3-student research team to test if standard off-the-shelf solar panels can work on Mars, or if future colonization missions will need special solar panels i.e. remaking existing supply chain. Methodology is to tune a halogen lamp light spectrum (clever filtering in different regions) to match the solar spectrum on Mars and Earth (and also changing the intensity of course) and see measure the efficency of solar panels. And then will simulate the temprature conditions.This allows us to isolate every variable and see how it affects the solar panel efficency. I came up with the idea and designed the whole experiment.
       `,
     },
     {
       id: "flyover",
       title: "Flyover Tricopter Drone",
       images: ["Flyover.jpg", "Flyover1.png"],
-      tags: ["Failed Project", "SolidWorks"],
+      tags: ["SolidWorks"],
       description: `
         Model F22 flyover drone designed to fly indoors in a basketball stadium for aerial demonstrations. Project was handed to me first. I did a lot of CAD in SolidWorks and prototyping. Project was then handed off to another lab memeber.
       `,
@@ -66,7 +66,7 @@ const SITE_CONTENT = {
       id: "FPGA-audio-analyzer",
       title: "Realtime Audio Analyzer",
       images: [],
-      tags: ["FPGA", "Hardware"],
+      tags: ["FPGA project", "Hardware"],
       description: `
         A custom audio analyzer built on an FPGA, designed to process and analyze audio signals in real-time. Audio comes in through the microphone, FPGA computes the FFT (realtime and fast because.. you know.. its an FPGA) then switches on the FPGA Basys 3 board are used to suppress different parts of the FFT output e.g. increase treble, suppress bass, etc and then the ifft of the resulting signal is computed and the output signal comes out through the pins which connects to a DAC aux module which connects to a big speaker. It worked perfectly, all of it.
       `,
