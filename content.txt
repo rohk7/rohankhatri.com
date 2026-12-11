@@ -78,7 +78,16 @@ A model F22 flyover drone designed to fly indoors in a basketball stadium for ae
 title: Realtime Audio Analyzer
 tags: FPGA project, Hardware
 description:
-Audio analyzer built on an FPGA to process audio signals in real-time. Audio comes in through the microphone, FPGA computes the FFT (realtime and fast because.. you know.. its an FPGA) then switches on the FPGA Basys 3 board are used to suppress different parts of the FFT output e.g. increase treble, suppress bass, etc and then the ifft of the resulting signal is computed and the output signal comes out of gpio pins which connect to a DAC aux module which is connected to an anker speaker. It worked perfectly, all of it.
+Audio analyzer built on an FPGA to process audio signals in real-time. Audio comes in through the microphone
+, FPGA computes the FFT then switches on the Basys 3 
+board are used to perform different things. The classfier mode tells what note is this audio signal and what instrument is the note being played on. And pass-through mode would use the onboard swtiches to apply 4th order LPF, HPF, BBF filters and suppress different parts of the FFT output e.g. increase treble, suppress bass, etc and 
+then the ifft of the resulting signal is computed and the output signal comes out of gpio pins which connect 
+to a DAC aux module which is connected to an anker speaker (audio goes in and comes out the other side in realtime, because.. you know.. it's an FPGA). 
+<br> Here's why I made this: so basically I was learning the physics of music and got fascinated by the idea that fourier transform of a 
+musical note has same shape for all instruments (you get same frequency spikes) but those harmonics are in different proportions. And turns out that it is one of 
+the main things that DEFINES an instrumnet (timbre) i.e. makes one instrument sound differnet from the other. 
+So I made this project on FPGA which could take the FFT use this idea to tell what note is this FFT for and then what instrument is this note being played on, and apply different filters on 
+the incoming audio signal.
 
 [project]
 title: Gravity-Based Height Measurement Device
