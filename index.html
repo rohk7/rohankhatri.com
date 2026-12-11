@@ -222,7 +222,7 @@
   <script>
     // ── Helpers ──────────────────────────────────────────────────────────────
     function clean(str) {
-      return str.trim().replace(/\n\s+/g, ' ');
+      return (str || '').trim().replace(/\n\s+/g, ' ');
     }
 
     function makeImageBlock(images, scroll) {
@@ -234,6 +234,7 @@
       return `<div class="${cls}">${imgs}</div>`;
     }
 
+    SITE_CONTENT_READY.then(SITE_CONTENT => {
     // ── Header & Education ────────────────────────────────────────────────────
     document.getElementById('site-name').textContent = SITE_CONTENT.name;
 
@@ -336,6 +337,7 @@
       <li>Phone: <a href="tel:+18065357664">${c.phone}</a></li>
       <li>GitHub: <a href="${c.githubUrl}">${c.github}</a></li>
     `;
+    });
 
     // ── Lightbox ──────────────────────────────────────────────────────────────
     const lightbox = document.getElementById('lightbox');
