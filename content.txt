@@ -29,7 +29,7 @@ expected: Expected Fall 2027
 text:
 I am Rohan and I am a junior Electrical Engineering and Physics student at Texas
 Tech University. I like to build and understand how things work.
-A day in my life mainly involves working on my projects, reading, and doing
+A day in my life mainly involves working on my projects, reading, jamming on my electric guitar and doing
 a lot of homework. Below are some of my major projects
 
 # ----------------------------------------------------------------------------
