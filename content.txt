@@ -21,7 +21,7 @@ name: Rohan Khatri
 
 [education]
 school: Texas Tech University
-degree: B.S. Electrical Engineering & Physics
+degree: B.S. Physics & Electrical Engineering
 gpa: 3.9/4.0
 expected: Expected Fall 2027
 
