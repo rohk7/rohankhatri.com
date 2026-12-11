@@ -1,7 +1,7 @@
 // Loads content.txt and builds SITE_CONTENT. Edit content.txt, not this file.
 const CONTENT_KEYS = new Set([
   'name', 'school', 'degree', 'gpa', 'expected', 'text',
-  'title', 'images', 'tags', 'description', 'keyDetail', 'technical', 'ps',
+  'id', 'title', 'images', 'tags', 'description', 'keyDetail', 'technical', 'ps',
   'note', 'footer', 'cover',
   'email1', 'email2', 'phone', 'github', 'githubUrl',
 ]);

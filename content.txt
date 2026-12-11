@@ -11,6 +11,9 @@
 #    - Lists (images, tags) are comma separated: a.jpg, b.jpg
 #    - HTML like <br> and <a href="...">links</a> is allowed in text.
 #    - Order of blocks in this file = order on the page.
+#    - Link straight to a project with yoursite.com/#<id>. The id is the
+#      title in lowercase with dashes, e.g. "Realtime Audio Analyzer" ->
+#      #realtime-audio-analyzer. Add "id: something" to a block to override.
 # ============================================================================
 
 [site]
